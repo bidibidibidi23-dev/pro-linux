@@ -18,7 +18,10 @@ jobs:
       - name: Install tools
         run: |
           sudo apt-get update
-          sudo apt-get install -y live-build debootstrap squashfs-tools xorriso isolinux
+          sudo apt-get install -y debootstrap squashfs-tools xorriso isolinux cpio curl
+          curl -fsSL https://deb.debian.org/debian/pool/main/l/live-build/live-build_20250505+deb13u1_all.deb -o /tmp/live-build.deb
+          echo "58e09779881cbcc631c49ceb703413e0247a87db01823e597b2a1c40a2afd8f4  /tmp/live-build.deb" | sha256sum -c -
+          sudo dpkg -i /tmp/live-build.deb
 
       - name: Configure system
         run: |
@@ -48,10 +51,6 @@ jobs:
           firefox-esr
           arc-theme
           papirus-icon-theme
-          EOF
-          # Remove Ubuntu's Casper package from live-build's live package pass.
-          cat > config/package-lists/pro-linux-remove.list.chroot_live_remove <<'EOF'
-          casper
           EOF
 
       - name: Apply temporary Fire Edition desktop theme
