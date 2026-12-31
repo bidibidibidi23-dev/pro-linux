@@ -23,6 +23,7 @@ jobs:
       - name: Configure system
         run: |
           sudo lb config \
+            --ignore-system-defaults \
             --distribution trixie \
             --architectures amd64 \
             --binary-images iso-hybrid \
@@ -47,10 +48,6 @@ jobs:
           firefox-esr
           arc-theme
           papirus-icon-theme
-          EOF
-          # Remove Ubuntu-only live package injected by the runner's live-build defaults.
-          cat > config/package-lists/pro-linux-remove.list.chroot_remove <<'EOF'
-          casper
           EOF
 
       - name: Apply temporary Fire Edition desktop theme
