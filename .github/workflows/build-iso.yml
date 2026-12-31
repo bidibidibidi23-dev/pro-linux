@@ -39,6 +39,39 @@ jobs:
           network-manager
           sudo
           firefox-esr
+          arc-theme
+          papirus-icon-theme
+          EOF
+
+
+      - name: Apply temporary Fire Edition desktop theme
+        run: |
+          mkdir -p config/includes.chroot/usr/share/backgrounds/pro-linux
+          cp pro-linux-fire-wallpaper.svg config/includes.chroot/usr/share/backgrounds/pro-linux/fire-new-year-2027.svg
+          mkdir -p config/includes.chroot/etc/xdg/xfce4/xfconf/xfce-perchannel-xml
+          cat > config/includes.chroot/etc/xdg/xfce4/xfconf/xfce-perchannel-xml/xfce4-desktop.xml <<'EOF'
+          <?xml version="1.0" encoding="UTF-8"?>
+          <channel name="xfce4-desktop" version="1.0">
+            <property name="backdrop" type="empty">
+              <property name="screen0" type="empty">
+                <property name="monitor0" type="empty">
+                  <property name="workspace0" type="empty">
+                    <property name="last-image" type="string" value="/usr/share/backgrounds/pro-linux/fire-new-year-2027.svg"/>
+                    <property name="image-style" type="int" value="5"/>
+                  </property>
+                </property>
+              </property>
+            </property>
+          </channel>
+          EOF
+          cat > config/includes.chroot/etc/xdg/xfce4/xfconf/xfce-perchannel-xml/xsettings.xml <<'EOF'
+          <?xml version="1.0" encoding="UTF-8"?>
+          <channel name="xsettings" version="1.0">
+            <property name="Net" type="empty">
+              <property name="ThemeName" type="string" value="Arc-Dark"/>
+              <property name="IconThemeName" type="string" value="Papirus-Dark"/>
+            </property>
+          </channel>
           EOF
 
       - name: Build ISO
@@ -49,6 +82,6 @@ jobs:
       - name: Upload ISO
         uses: actions/upload-artifact@v4
         with:
-          name: PRO-LINUX-ISO
+          name: PRO-LINUX-FIRE-NEW-YEAR-2027-ISO
           path: "*.iso"
           if-no-files-found: error
