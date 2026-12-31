@@ -49,6 +49,10 @@ jobs:
           arc-theme
           papirus-icon-theme
           EOF
+          # Remove Ubuntu's Casper package from live-build's live package pass.
+          cat > config/package-lists/pro-linux-remove.list.chroot_live_remove <<'EOF'
+          casper
+          EOF
 
       - name: Apply temporary Fire Edition desktop theme
         run: |
