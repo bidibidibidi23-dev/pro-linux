@@ -28,6 +28,7 @@ jobs:
             --architectures amd64 \
             --binary-images iso-hybrid \
             --archive-areas "main contrib non-free non-free-firmware"
+          sudo chown -R "$USER":"$USER" config
 
       - name: Add desktop packages
         run: |
