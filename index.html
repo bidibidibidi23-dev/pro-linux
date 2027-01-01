@@ -679,12 +679,71 @@ summary{color:#eaf5ff;}
 }
 </style>
 
+
+<style>
+/* PRO LINUX complete visual polish — champagne, graphite and warm silver */
+:root{--brand-silver:#e8e1d2;--brand-muted:#bcb5a8;--brand-gold:#c8ad78}
+.brand-tools .brand-link{gap:10px}
+.brand-tools .brand-mark{display:grid;place-items:center;width:43px;height:43px;border:1px solid rgba(220,207,178,.55);border-radius:13px;background:linear-gradient(145deg,#35332f,#171817);font-size:1.55rem;box-shadow:0 5px 18px #0006,inset 0 1px 0 #ffffff22}
+.brand-tools .brand-word{font-size:clamp(1.9rem,3.5vw,2.55rem)!important;letter-spacing:1.8px!important;color:var(--brand-silver)!important;text-shadow:0 2px 0 #777064,0 0 18px #d8cdb533!important}
+.brand-tools .brand-word span{color:#c7c0b2!important;text-shadow:0 0 14px #d8cdb52b!important}
+.brand-slogan{margin:0 auto 20px;color:var(--brand-silver);font-size:clamp(1.05rem,2.5vw,1.35rem);font-weight:800;letter-spacing:.3px}
+.hero h1{margin-bottom:5px}
+.hero .art{border-color:#9b8c6c66;box-shadow:0 18px 48px #0008,0 0 0 5px #d8cdb50a}
+.hero-status{border-color:#a99a7a88;background:linear-gradient(120deg,#24231f,#121513);color:#e7e0d2}
+.hero-status b{color:#e5c98e}
+.hero-highlights div{border-color:#8e826b66;background:linear-gradient(145deg,#292923,#141714)}
+.hero-highlights strong{color:#e4d2aa}
+.btn{border-radius:13px;font-weight:850;letter-spacing:.1px}
+.btn.primary{background:linear-gradient(135deg,#eee6d5,#b8ad98);color:#24231f;box-shadow:0 8px 25px #0005;border:1px solid #fff9}
+.btn.secondary{background:linear-gradient(145deg,#252722,#151713);border:1px solid #a99b7b;color:#eee7d8}
+.btn:hover{transform:translateY(-3px);filter:brightness(1.07);box-shadow:0 14px 28px #0007}
+.pill-link{border-color:#91866f;color:#e8e0d1;background:#211f1b}
+.download{border-color:#a99a7a;background:linear-gradient(145deg,#24251f,#101411);box-shadow:0 18px 45px #0005}
+.download .btn.primary{font-size:1.12rem;padding:16px 30px;min-width:min(100%,260px)}
+.section-title{color:#eee6d7}
+.card,.info-box,details,.changelog-entry{box-shadow:0 10px 28px #0003}
+.card:hover,.info-box:hover{border-color:#b7a47e;box-shadow:0 15px 32px #0006}
+body{font-family:system-ui,-apple-system,"Segoe UI",Tahoma,Arial,sans-serif}
+footer{margin-top:35px;padding:34px 12px 28px;border-top:1px solid #a99a7a66;background:linear-gradient(180deg,#11151000,#171914);color:#c9c2b4}
+.footer-brand{font-size:1.65rem;font-weight:950;letter-spacing:1.3px;color:#eee6d7}
+.footer-slogan{margin:4px 0 15px;color:#b9ad95;font-weight:650}
+.footer-rule{width:76px;height:2px;margin:0 auto 16px;background:linear-gradient(90deg,transparent,#c8ad78,transparent)}
+footer span{display:inline-block;margin-top:5px;color:#928b7d}
+.reveal-ready main section:not(.hero){opacity:0;transform:translateY(18px);transition:opacity .65s ease,transform .65s ease}
+.reveal-ready main section.is-visible{opacity:1;transform:translateY(0)}
+@media(max-width:600px){
+ .brand-tools .brand-mark{width:36px;height:36px;font-size:1.25rem}
+ .brand-tools .brand-word{font-size:1.55rem!important;letter-spacing:1px!important}
+ .brand-slogan{margin-bottom:16px}
+ .download .btn.primary{width:100%;max-width:340px}
+}
+@media(prefers-reduced-motion:reduce){
+ *,*::before,*::after{scroll-behavior:auto!important;transition:none!important;animation:none!important}
+ .reveal-ready main section:not(.hero){opacity:1;transform:none}
+}
+</style>
+<script>
+(function(){
+  if(window.matchMedia&&window.matchMedia("(prefers-reduced-motion: reduce)").matches)return;
+  const sections=[...document.querySelectorAll("main section:not(.hero)")];
+  if(!("IntersectionObserver" in window))return;
+  document.documentElement.classList.add("reveal-ready");
+  const observer=new IntersectionObserver(entries=>{
+    entries.forEach(entry=>{
+      if(entry.isIntersecting){entry.target.classList.add("is-visible");observer.unobserve(entry.target);}
+    });
+  },{threshold:.08});
+  sections.forEach(section=>observer.observe(section));
+})();
+</script>
+
 </head>
 <body>
 <div class="wrap" id="top">
 <header>
   <div class="brand-tools">
-    <a class="brand-link" href="#top" aria-label="PRO LINUX"><span class="brand-word">PRO <span>LINUX</span></span></a>
+    <a class="brand-link" href="#top" aria-label="PRO LINUX"><span class="brand-mark" aria-hidden="true">🦁</span><span class="brand-word">PRO <span>LINUX</span></span></a>
     <label class="language-picker"><span class="language-label">🌐 اللغة</span><select id="site-language" aria-label="اختر لغة الموقع"><option value="ar">العربية</option><option value="fr">Français</option><option value="en">English</option><option value="it">Italiano</option><option value="tr">Türkçe</option><option value="de">Deutsch</option><option value="es">Español</option><option value="pt">Português</option><option value="ru">Русский</option><option value="zh">中文</option><option value="ja">日本語</option><option value="ko">한국어</option><option value="hi">हिन्दी</option><option value="ur">اردو</option><option value="fa">فارسی</option><option value="nl">Nederlands</option><option value="pl">Polski</option><option value="sv">Svenska</option><option value="id">Bahasa Indonesia</option><option value="ms">Bahasa Melayu</option><option value="bn">বাংলা</option><option value="sw">Kiswahili</option><option value="uk">Українська</option><option value="el">Ελληνικά</option><option value="th">ไทย</option><option value="vi">Tiếng Việt</option></select></label>
   </div>
   <button class="nav-toggle" id="nav-toggle" type="button" aria-expanded="false" aria-controls="main-nav"><span></span><span></span><span></span><b>القائمة</b></button>
@@ -697,6 +756,7 @@ summary{color:#eaf5ff;}
 
   
   <h1>مرحباً بك في PRO LINUX</h1>
+  <p class="brand-slogan">قوة الأداء، حرية الاختيار.</p>
   <div class="hero-status"><span class="live-dot"></span> الإصدار الحالي <b>PRO LINUX 1.1 — Build #56</b></div>
   <p class="lead">تعرّف على مشروع PRO LINUX: توزيعة مبنية على Debian 13 Trixie، بهوية مستقلة ورؤية تركز على الحرية والبساطة.</p>
   <div class="hero-highlights">
@@ -1031,7 +1091,7 @@ summary{color:#eaf5ff;}
 </main>
 
 
-<footer>© 2026 PRO LINUX<br>Founder &amp; Creator: Abderrahmane Bidi</footer>
+<footer><div class="footer-brand">🦁 PRO LINUX</div><p class="footer-slogan">قوة الأداء، حرية الاختيار.</p><div class="footer-rule"></div>© 2027 PRO LINUX · جميع الحقوق محفوظة<br><span>Founder &amp; Creator: Abderrahmane Bidi</span></footer>
 </div>
 
 <script>
