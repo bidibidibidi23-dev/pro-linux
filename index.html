@@ -710,8 +710,7 @@ summary{color:#eaf5ff;}
   <nav id="main-nav"><a href="#dashboard">لوحة المشروع</a><a href="#about">عن المشروع</a><a href="#our-story">قصتنا</a><a href="#features">المميزات</a><a href="#specs">المواصفات</a><a href="#roadmap">خطة التطوير</a><a href="#compatibility">توافق الأجهزة</a><a href="#pro-tools">أدوات PRO</a><a href="#getting-started">ابدأ هنا</a><a href="#test-guide">دليل التجربة</a><a href="#changelog">PRO Updates</a><a href="#github-stats">إحصائيات GitHub</a><a href="#download">مركز التحميل</a><a href="#faq">الأسئلة</a>
   </nav>
 </header>
-<main>
-<section class="hero">
+<main><section class="hero">
 <img class="art" src="assets/1000011899.png?v=1" alt="الصورة الكاملة لمؤسس PRO LINUX مع شعار الأسد الأزرق وDebian">
 
   
@@ -833,6 +832,37 @@ summary{color:#eaf5ff;}
   <p class="notice">تم التحقق من الإقلاع والتثبيت والشبكة والصوت والتحديثات على جهاز فعلي. قد يختلف التوافق حسب مكونات الأجهزة.</p>
 </section>
 
+<section id="roadmap">
+  <h2 class="section-title">PRO Roadmap — خارطة طريق PRO LINUX</h2>
+  <div class="card">
+    <div class="timeline">
+      <article><h3>المرحلة الحالية — PRO LINUX 1.1</h3><p>الإصدار الحالي المعتمد هو PRO LINUX 1.1 — Build #56، مبني على Debian 13 Trixie وXFCE، وقد اجتاز اختبارات الإقلاع والتثبيت والشبكة والصوت.</p><span class="status current">الإصدار الحالي</span></article>
+      <article><h3>إصدار PRO LINUX 1.1</h3><p>إصدار PRO LINUX 1.1 مبني على Debian 13 Trixie وXFCE. اجتاز اختبارات الإقلاع من USB والتثبيت على القرص والشبكة والصوت والتحديثات على جهاز فعلي، إضافة إلى اختبارات GTK وإقلاع QEMU.</p><span class="status current">إصدار مستقر — Build #56</span><p><a class="pill-link" href="https://github.com/Abderrahmane-bidi/PRO-LINUX-BUILD/tree/development/pro-linux-1.1" target="_blank" rel="noopener noreferrer">ملفات تطوير 1.1 ↗</a><a class="pill-link" href="https://github.com/Abderrahmane-bidi/PRO-LINUX-BUILD/actions" target="_blank" rel="noopener noreferrer">متابعة اختبارات البناء ↗</a></p></article>
+      <article><h3>أدوات PRO الخاصة</h3><p>تم تطوير PRO STORE وPRO Control Center وPRO Terminal وPRO Memory وPRO Welcome وPRO Settings، مع إضافة ثيم PRO وخلفية وأيقونة رسمية.</p><span class="status current">6 واجهات اجتازت اختبارات GTK</span></article>
+      <article><h3>نتائج التحقق من Build #56</h3><p>اكتملت اختبارات الإقلاع من USB والتثبيت على القرص والشبكة والصوت والتحديثات على جهاز فعلي، إلى جانب اختبارات GTK وإقلاع QEMU (BIOS).</p><span class="status current">مكتمل — Build #56</span></article>
+    </div>
+  </div>
+</section>
+
+<section id="compatibility">
+  <h2 class="section-title">PRO Compatibility — توافق الأجهزة</h2>
+  <p class="pro-intro">قائمة تحقق تساعدك على الاستعداد لتجربة PRO LINUX قبل التثبيت.</p>
+  <div class="compat-panel">
+    <div class="compat-note">هذا فحص إرشادي يدوي داخل الموقع، وليس أداة تفحص مكونات جهازك تلقائياً. تحقق من توافق جهازك مع الإصدار الحالي قبل التثبيت.</div>
+    <div class="compat-list">
+      <label class="compat-item"><input type="checkbox" class="compat-check"><span><strong>المعمارية AMD64 / x86_64</strong><br><small>تأكد أن جهازك يدعم معمارية ISO الحالية.</small></span></label>
+      <label class="compat-item"><input type="checkbox" class="compat-check"><span><strong>نسخة احتياطية للملفات</strong><br><small>احتفظ بنسخة من ملفاتك المهمة قبل أي تجربة تثبيت.</small></span></label>
+      <label class="compat-item"><input type="checkbox" class="compat-check"><span><strong>التحقق من ملف ISO</strong><br><small>قارن قيمة SHA256 مع الملف المنشور في صفحة التحميل.</small></span></label>
+      <label class="compat-item"><input type="checkbox" class="compat-check"><span><strong>تجربة الجلسة الحية أولاً</strong><br><small>اختبر العرض ولوحة المفاتيح والصوت والشبكة قبل التفكير في التثبيت.</small></span></label>
+      <label class="compat-item"><input type="checkbox" class="compat-check"><span><strong>تأكد من دعم الإقلاع</strong><br><small>راجع إعدادات UEFI/BIOS وخيار الإقلاع المناسب لجهازك.</small></span></label>
+    </div>
+    <div class="compat-progress" aria-hidden="true"><span id="compat-progress-fill"></span></div>
+    <p class="compat-result" id="compat-result" aria-live="polite">أكملت 0 من 5 خطوات.</p>
+    <p class="project-note">إكمال القائمة لا يضمن التوافق؛ قد تختلف النتائج حسب مكونات الجهاز وبرامج التشغيل.</p>
+    <div class="actions"><a class="btn primary" href="#download">الانتقال إلى مركز التحميل</a><a class="btn secondary" href="https://github.com/Abderrahmane-bidi/PRO-LINUX-BUILD/issues" target="_blank" rel="noopener">الإبلاغ عن مشكلة توافق</a></div>
+  </div>
+</section>
+
 <section id="pro-tools">
   <h2 class="section-title">أدوات PRO الخاصة</h2>
   <p class="pro-intro">نعمل على بناء أدوات تحمل هوية PRO LINUX لتسهيل استخدام النظام وإدارته.</p>
@@ -931,45 +961,6 @@ summary{color:#eaf5ff;}
 </section>
 
 
-<section id="compatibility">
-  <h2 class="section-title">PRO Compatibility — توافق الأجهزة</h2>
-  <p class="pro-intro">قائمة تحقق تساعدك على الاستعداد لتجربة PRO LINUX قبل التثبيت.</p>
-  <div class="compat-panel">
-    <div class="compat-note">هذا فحص إرشادي يدوي داخل الموقع، وليس أداة تفحص مكونات جهازك تلقائياً. تحقق من توافق جهازك مع الإصدار الحالي قبل التثبيت.</div>
-    <div class="compat-list">
-      <label class="compat-item"><input type="checkbox" class="compat-check"><span><strong>المعمارية AMD64 / x86_64</strong><br><small>تأكد أن جهازك يدعم معمارية ISO الحالية.</small></span></label>
-      <label class="compat-item"><input type="checkbox" class="compat-check"><span><strong>نسخة احتياطية للملفات</strong><br><small>احتفظ بنسخة من ملفاتك المهمة قبل أي تجربة تثبيت.</small></span></label>
-      <label class="compat-item"><input type="checkbox" class="compat-check"><span><strong>التحقق من ملف ISO</strong><br><small>قارن قيمة SHA256 مع الملف المنشور في صفحة التحميل.</small></span></label>
-      <label class="compat-item"><input type="checkbox" class="compat-check"><span><strong>تجربة الجلسة الحية أولاً</strong><br><small>اختبر العرض ولوحة المفاتيح والصوت والشبكة قبل التفكير في التثبيت.</small></span></label>
-      <label class="compat-item"><input type="checkbox" class="compat-check"><span><strong>تأكد من دعم الإقلاع</strong><br><small>راجع إعدادات UEFI/BIOS وخيار الإقلاع المناسب لجهازك.</small></span></label>
-    </div>
-    <div class="compat-progress" aria-hidden="true"><span id="compat-progress-fill"></span></div>
-    <p class="compat-result" id="compat-result" aria-live="polite">أكملت 0 من 5 خطوات.</p>
-    <p class="project-note">إكمال القائمة لا يضمن التوافق؛ قد تختلف النتائج حسب مكونات الجهاز وبرامج التشغيل.</p>
-    <div class="actions"><a class="btn primary" href="#download">الانتقال إلى مركز التحميل</a><a class="btn secondary" href="https://github.com/Abderrahmane-bidi/PRO-LINUX-BUILD/issues" target="_blank" rel="noopener">الإبلاغ عن مشكلة توافق</a></div>
-  </div>
-</section>
-
-<section id="roadmap">
-  <h2 class="section-title">PRO Roadmap — خارطة طريق PRO LINUX</h2>
-  <div class="card">
-    <div class="timeline">
-      <article><h3>المرحلة الحالية — PRO LINUX 1.1</h3><p>الإصدار الحالي المعتمد هو PRO LINUX 1.1 — Build #56، مبني على Debian 13 Trixie وXFCE، وقد اجتاز اختبارات الإقلاع والتثبيت والشبكة والصوت.</p><span class="status current">الإصدار الحالي</span></article>
-      <article><h3>إصدار PRO LINUX 1.1</h3><p>إصدار PRO LINUX 1.1 مبني على Debian 13 Trixie وXFCE. اجتاز اختبارات الإقلاع من USB والتثبيت على القرص والشبكة والصوت والتحديثات على جهاز فعلي، إضافة إلى اختبارات GTK وإقلاع QEMU.</p><span class="status current">إصدار مستقر — Build #56</span><p><a class="pill-link" href="https://github.com/Abderrahmane-bidi/PRO-LINUX-BUILD/tree/development/pro-linux-1.1" target="_blank" rel="noopener noreferrer">ملفات تطوير 1.1 ↗</a><a class="pill-link" href="https://github.com/Abderrahmane-bidi/PRO-LINUX-BUILD/actions" target="_blank" rel="noopener noreferrer">متابعة اختبارات البناء ↗</a></p></article>
-      <article><h3>أدوات PRO الخاصة</h3><p>تم تطوير PRO STORE وPRO Control Center وPRO Terminal وPRO Memory وPRO Welcome وPRO Settings، مع إضافة ثيم PRO وخلفية وأيقونة رسمية.</p><span class="status current">6 واجهات اجتازت اختبارات GTK</span></article>
-      <article><h3>نتائج التحقق من Build #56</h3><p>اكتملت اختبارات الإقلاع من USB والتثبيت على القرص والشبكة والصوت والتحديثات على جهاز فعلي، إلى جانب اختبارات GTK وإقلاع QEMU (BIOS).</p><span class="status current">مكتمل — Build #56</span></article>
-    </div>
-  </div>
-</section>
-
-<section id="faq">
-  <h2 class="section-title">الأسئلة الشائعة</h2>
-  <details><summary>هل PRO LINUX مبني على Debian؟</summary><p>نعم، الإصدار المنشور مبني على Debian 13 Trixie لمعمارية AMD64.</p></details>
-  <details><summary>هل النظام جاهز للاستعمال اليومي؟</summary><p>تم اعتماد PRO LINUX 1.1 — Build #56 إصدارًا مستقرًا بعد نجاح اختبارات الإقلاع والتثبيت والشبكة والصوت والتحديثات على جهاز فعلي. قد يختلف التوافق حسب مكونات الأجهزة.</p></details>
-  <details><summary>كيف أتحقق من ملف ISO؟</summary><p>حمّل ملف SHA256 المرفق مع الإصدار وقارنه ببصمة الملف بعد التنزيل قبل استخدامه.</p></details>
-  <details><summary>أين أبلغ عن مشكلة؟</summary><p>يمكنك فتح صفحة Issues في مستودع بناء PRO LINUX وكتابة وصف المشكلة ومعلومات الجهاز.</p></details>
-</section>
-
 <section id="community">
   <h2 class="section-title">المصدر والمجتمع</h2>
   <div class="card">
@@ -1032,6 +1023,14 @@ summary{color:#eaf5ff;}
     <p class="notice">الإصدارات الأقدم ونسخ التطوير متاحة في أرشيف GitHub، لكنها ليست الإصدار الحالي الموصى به. Wine لا يضمن تشغيل جميع برامج Windows.</p>
     <p><a class="pill-link" href="https://github.com/Abderrahmane-bidi/PRO-LINUX-BUILD/releases" target="_blank" rel="noopener">أرشيف جميع الإصدارات ↗</a></p>
   </div>
+</section>
+
+<section id="faq">
+  <h2 class="section-title">الأسئلة الشائعة</h2>
+  <details><summary>هل PRO LINUX مبني على Debian؟</summary><p>نعم، الإصدار المنشور مبني على Debian 13 Trixie لمعمارية AMD64.</p></details>
+  <details><summary>هل النظام جاهز للاستعمال اليومي؟</summary><p>تم اعتماد PRO LINUX 1.1 — Build #56 إصدارًا مستقرًا بعد نجاح اختبارات الإقلاع والتثبيت والشبكة والصوت والتحديثات على جهاز فعلي. قد يختلف التوافق حسب مكونات الأجهزة.</p></details>
+  <details><summary>كيف أتحقق من ملف ISO؟</summary><p>حمّل ملف SHA256 المرفق مع الإصدار وقارنه ببصمة الملف بعد التنزيل قبل استخدامه.</p></details>
+  <details><summary>أين أبلغ عن مشكلة؟</summary><p>يمكنك فتح صفحة Issues في مستودع بناء PRO LINUX وكتابة وصف المشكلة ومعلومات الجهاز.</p></details>
 </section>
 
 <section class="ad-slot" aria-label="مساحة إعلانية أسفل التحميل">
