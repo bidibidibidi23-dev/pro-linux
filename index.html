@@ -679,6 +679,25 @@ summary{color:#eaf5ff;}
 }
 </style>
 
+
+<style>
+/* Download center: clearer layout and animated download icon */
+#download{padding-top:34px}
+#download .download{max-width:900px;margin:0 auto;padding:clamp(20px,4vw,38px);background:linear-gradient(145deg,#102b4b,#09182b)!important;border:1px solid #47718f!important;box-shadow:0 18px 42px #0004}
+#download .download>.section-title{margin-bottom:10px}
+#download .download>.lead{margin:8px auto 24px}
+#download .download .cards{max-width:680px;margin:0 auto}
+#download .download .card{padding:clamp(18px,3vw,28px);border-color:#47718f!important;background:linear-gradient(145deg,#142d49,#0b1b30)!important}
+#download .download .card>.icon{font-size:2.35rem}
+.download-cta{display:inline-flex!important;align-items:center;justify-content:center;gap:12px;margin-top:16px;min-height:54px;padding:13px 25px!important;border:1px solid #a7d8ed!important;border-radius:14px!important;background:linear-gradient(110deg,#286fae,#3298bd)!important;color:#fff!important;font-weight:900!important;box-shadow:0 8px 24px #3298bd44!important}
+.download-cta:hover{transform:translateY(-3px);box-shadow:0 13px 30px #3298bd66!important}
+.download-icon{display:inline-grid;place-items:center;width:30px;height:30px;font-size:1.65rem;line-height:1;color:#fff;animation:download-bob 1.15s ease-in-out infinite}
+@keyframes download-bob{0%,100%{transform:translateY(-4px)}50%{transform:translateY(5px)}}
+#download .notice{max-width:700px;margin:22px auto 12px}
+#download .pill-link{display:inline-block}
+@media(max-width:600px){#download .download{padding:20px 12px}#download .download .card{padding:18px 12px}.download-cta{width:100%;max-width:340px}}
+@media(prefers-reduced-motion:reduce){.download-icon{animation:none}.download-cta{transition:none}}
+</style>
 </head>
 <body>
 <div class="wrap" id="top">
@@ -1005,7 +1024,7 @@ summary{color:#eaf5ff;}
         <p>Debian 13 Trixie · AMD64 · XFCE · الحجم: نحو 603 MiB</p>
         <p><span class="status current">الإصدار الحالي المستقر</span></p>
         <p>اجتازت أدوات PRO اختبارات GTK، ونجحت اختبارات الإقلاع والتثبيت والشبكة والصوت والتحديثات على جهاز فعلي، إضافة إلى اختبار الإقلاع عبر QEMU (BIOS).</p>
-        <a class="btn primary" href="https://github.com/Abderrahmane-bidi/PRO-LINUX-BUILD/releases/download/v1.1-build-56/PRO-LINUX-1.1-trixie-amd64.iso" target="_blank" rel="noopener">تحميل ISO — PRO LINUX 1.1</a>
+        <a class="btn primary download-cta" href="https://github.com/Abderrahmane-bidi/PRO-LINUX-BUILD/releases/download/v1.1-build-56/PRO-LINUX-1.1-trixie-amd64.iso" target="_blank" rel="noopener"><span class="download-icon" aria-hidden="true">⬇</span><span>تحميل PRO LINUX 1.1</span></a>
         <p><a class="pill-link" href="https://github.com/Abderrahmane-bidi/PRO-LINUX-BUILD/releases/tag/v1.1-build-56" target="_blank" rel="noopener">ملاحظات الإصدار ↗</a>
         <a class="pill-link" href="https://github.com/Abderrahmane-bidi/PRO-LINUX-BUILD/releases/download/v1.1-build-56/PRO-LINUX-1.1-trixie-amd64.iso.sha256" target="_blank" rel="noopener">ملف SHA256 ↗</a></p>
       </div>
