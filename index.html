@@ -634,6 +634,30 @@ summary{color:#eaf5ff;}
 .card:hover,.info-box:hover{border-color:#a994d6 !important;box-shadow:0 12px 28px #100b20 !important}
 .card p,.info-box p,.changelog-entry ul,.github-stat-label,.github-meta,.translator-note{color:#d0c7e3 !important}
 
+
+/* Make the language selector prominent and easy to find */
+.brand-tools .language-picker{
+  display:inline-flex!important;align-items:center!important;gap:9px!important;
+  margin-inline-start:18px!important;padding:9px 13px!important;
+  border:1px solid #a994d6!important;border-radius:12px!important;
+  background:linear-gradient(145deg,#292044,#17152d)!important;
+  color:#eee7ff!important;box-shadow:0 4px 16px #08051388!important;
+}
+.brand-tools .language-label{
+  display:inline-block!important;font-size:.9rem!important;
+  font-weight:850!important;white-space:nowrap!important;color:#d9cafa!important;
+}
+.brand-tools .language-picker select{
+  min-width:105px!important;max-width:145px!important;
+  padding:3px 5px!important;color:#fff!important;font-weight:750!important;
+}
+.brand-tools .language-picker select option{background:#211a35!important;color:#fff!important}
+@media(max-width:600px){
+  .brand-tools .language-picker{margin-inline-start:8px!important;padding:7px 9px!important;gap:5px!important}
+  .brand-tools .language-label{font-size:.82rem!important}
+  .brand-tools .language-picker select{min-width:88px!important;max-width:105px!important}
+}
+
 </style>
   <meta name="google-site-verification" content="LFUnZoeafvO8YhCEfzqSn8SYTCmkmuHDUBWr3-uBCZU" />
 </head>
@@ -642,7 +666,7 @@ summary{color:#eaf5ff;}
 <header>
   <div class="brand-tools">
     <a class="brand-link" href="#top" aria-label="PRO LINUX"><span class="brand-word">PRO <span>LINUX</span></span></a>
-    <label class="language-picker"><span aria-hidden="true">🌐</span><select id="site-language" aria-label="Choose language"><option value="ar">العربية</option><option value="fr">Français</option><option value="en">English</option><option value="it">Italiano</option><option value="tr">Türkçe</option><option value="de">Deutsch</option><option value="es">Español</option><option value="pt">Português</option><option value="ru">Русский</option><option value="zh">中文</option><option value="ja">日本語</option><option value="ko">한국어</option><option value="hi">हिन्दी</option><option value="ur">اردو</option><option value="fa">فارسی</option><option value="nl">Nederlands</option><option value="pl">Polski</option><option value="sv">Svenska</option><option value="id">Bahasa Indonesia</option><option value="ms">Bahasa Melayu</option><option value="bn">বাংলা</option><option value="sw">Kiswahili</option><option value="uk">Українська</option><option value="el">Ελληνικά</option><option value="th">ไทย</option><option value="vi">Tiếng Việt</option></select></label>
+    <label class="language-picker"><span class="language-label">🌐 اللغة</span><select id="site-language" aria-label="اختر لغة الموقع"><option value="ar">العربية</option><option value="fr">Français</option><option value="en">English</option><option value="it">Italiano</option><option value="tr">Türkçe</option><option value="de">Deutsch</option><option value="es">Español</option><option value="pt">Português</option><option value="ru">Русский</option><option value="zh">中文</option><option value="ja">日本語</option><option value="ko">한국어</option><option value="hi">हिन्दी</option><option value="ur">اردو</option><option value="fa">فارسی</option><option value="nl">Nederlands</option><option value="pl">Polski</option><option value="sv">Svenska</option><option value="id">Bahasa Indonesia</option><option value="ms">Bahasa Melayu</option><option value="bn">বাংলা</option><option value="sw">Kiswahili</option><option value="uk">Українська</option><option value="el">Ελληνικά</option><option value="th">ไทย</option><option value="vi">Tiếng Việt</option></select></label>
   </div>
   <button class="nav-toggle" id="nav-toggle" type="button" aria-expanded="false" aria-controls="main-nav"><span></span><span></span><span></span><b>القائمة</b></button>
   <nav id="main-nav"><a href="#dashboard">لوحة المشروع</a><a href="#about">عن المشروع</a><a href="#our-story">قصتنا</a><a href="#features">المميزات</a><a href="#specs">المواصفات</a><a href="#roadmap">خطة التطوير</a><a href="#compatibility">توافق الأجهزة</a><a href="#pro-tools">أدوات PRO</a><a href="#getting-started">ابدأ هنا</a><a href="#test-guide">دليل التجربة</a><a href="#changelog">PRO Updates</a><a href="#github-stats">إحصائيات GitHub</a><a href="#download">مركز التحميل</a><a href="#faq">الأسئلة</a>
